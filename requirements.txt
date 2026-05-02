@@ -1,0 +1,13 @@
+pandas
+numpy
+matplotlib
+yfinance
+plotly
+scikit-learn
+tensorflow
+keras
+nbformat>=4.2.0
+pandas-datareader
+ipython
+notebook
+flask
